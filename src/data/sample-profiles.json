@@ -1,0 +1,834 @@
+[
+  {
+    "id": "48833c21-3b29-5b0f-b85f-a69957cba36f",
+    "owner_id": null,
+    "slug": "amara-okafor-48833c",
+    "full_name": "Amara Okafor",
+    "headline": "Data Scientist · Forecasting & Causal Inference",
+    "bio": "I build forecasting models that help community organizations plan staffing and budgets. Previously analyzed enrollment trends for a Chicago education nonprofit.",
+    "location": "Chicago, IL",
+    "email": "amaraokafor@example.com",
+    "linkedin_url": "https://www.linkedin.com/in/amaraokafor-example",
+    "github_url": "https://github.com/amaraokafor-example",
+    "portfolio_url": "https://amaraokafor.example.com",
+    "resume_url": "https://amaraokafor.example.com/resume.pdf",
+    "headshot_url": null,
+    "skills": [
+      "Machine learning",
+      "Statistics",
+      "A/B testing",
+      "Data visualization"
+    ],
+    "programming_languages": [
+      "Python",
+      "SQL",
+      "R"
+    ],
+    "tech_stack": [
+      "pandas",
+      "scikit-learn",
+      "PyTorch",
+      "PostgreSQL",
+      "Tableau"
+    ],
+    "target_roles": [
+      "Data Science",
+      "AI/ML"
+    ],
+    "target_job_titles": [
+      "Data Scientist",
+      "ML Engineer"
+    ],
+    "projects": [
+      {
+        "title": "Enrollment Forecaster",
+        "url": "https://github.com/amaraokafor-example/enrollment-forecaster",
+        "description": "Prophet + gradient boosting model predicting monthly program enrollment within 6% MAPE.",
+        "type": "Machine learning"
+      },
+      {
+        "title": "Chicago 311 Explorer",
+        "url": "https://github.com/amaraokafor-example/chicago-311-explorer",
+        "description": "Interactive dashboard of 2M+ service requests by ward.",
+        "type": "Dashboard / BI"
+      }
+    ],
+    "education": "M.S. Data Science, DePaul University",
+    "education_level": "Master's",
+    "experience_level": "Junior (1–3 yrs)",
+    "work_types": [
+      "Remote",
+      "Hybrid"
+    ],
+    "relocation_open": true,
+    "remote_open": true,
+    "availability": [
+      "Full-time",
+      "Contract"
+    ],
+    "work_authorization": "US Citizen",
+    "profile_status": "approved",
+    "featured_candidate": true,
+    "admin_notes": null,
+    "created_at": "2026-11-01T15:00:00Z",
+    "updated_at": "2026-11-21T15:00:00Z"
+  },
+  {
+    "id": "916a607d-5025-5771-a306-c68f56e584cf",
+    "owner_id": null,
+    "slug": "diego-ram-rez-916a60",
+    "full_name": "Diego Ramírez",
+    "headline": "Full-Stack Engineer · React, Next.js & Postgres",
+    "bio": "Full-stack developer who loves shipping tools people actually use. Built volunteer scheduling software now used by three Chicago food pantries.",
+    "location": "Chicago, IL",
+    "email": "diegoramrez@example.com",
+    "linkedin_url": "https://www.linkedin.com/in/diegoramrez-example",
+    "github_url": "https://github.com/diegoramrez-example",
+    "portfolio_url": "https://diegoramrez.example.com",
+    "resume_url": "https://diegoramrez.example.com/resume.pdf",
+    "headshot_url": null,
+    "skills": [
+      "REST APIs",
+      "Agile",
+      "Cloud architecture"
+    ],
+    "programming_languages": [
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "SQL"
+    ],
+    "tech_stack": [
+      "React",
+      "Next.js",
+      "Node.js",
+      "Supabase",
+      "AWS",
+      "Docker"
+    ],
+    "target_roles": [
+      "Software Engineering",
+      "Cloud Engineering"
+    ],
+    "target_job_titles": [
+      "Software Engineer",
+      "Full-Stack Developer"
+    ],
+    "projects": [
+      {
+        "title": "PantryShift",
+        "url": "https://github.com/diegoramrez-example/pantryshift",
+        "description": "Volunteer scheduling app for food pantries with SMS reminders.",
+        "type": "Web app"
+      },
+      {
+        "title": "Transit Ping",
+        "url": "https://github.com/diegoramrez-example/transit-ping",
+        "description": "Push alerts for CTA delays using the public Train Tracker API.",
+        "type": "API / Backend"
+      }
+    ],
+    "education": "B.S. Computer Science, UIC",
+    "education_level": "Bachelor's",
+    "experience_level": "Entry level (0–1 yrs)",
+    "work_types": [
+      "Hybrid",
+      "In-person"
+    ],
+    "relocation_open": false,
+    "remote_open": false,
+    "availability": [
+      "Full-time",
+      "Internship"
+    ],
+    "work_authorization": "US Permanent Resident",
+    "profile_status": "approved",
+    "featured_candidate": true,
+    "admin_notes": null,
+    "created_at": "2026-11-02T15:00:00Z",
+    "updated_at": "2026-11-22T15:00:00Z"
+  },
+  {
+    "id": "0ca8829e-95d5-5bb1-a6b4-3a2dff01a364",
+    "owner_id": null,
+    "slug": "priya-natarajan-0ca882",
+    "full_name": "Priya Natarajan",
+    "headline": "Data Analyst · SQL, Power BI & storytelling",
+    "bio": "I turn messy operational data into dashboards leaders read every Monday. Background in healthcare operations.",
+    "location": "Naperville, IL",
+    "email": "priyanatarajan@example.com",
+    "linkedin_url": "https://www.linkedin.com/in/priyanatarajan-example",
+    "github_url": "https://github.com/priyanatarajan-example",
+    "portfolio_url": "https://priyanatarajan.example.com",
+    "resume_url": "https://priyanatarajan.example.com/resume.pdf",
+    "headshot_url": null,
+    "skills": [
+      "Data visualization",
+      "Data cleaning",
+      "Stakeholder communication",
+      "ETL"
+    ],
+    "programming_languages": [
+      "SQL",
+      "Python"
+    ],
+    "tech_stack": [
+      "Power BI",
+      "Excel",
+      "Snowflake",
+      "dbt"
+    ],
+    "target_roles": [
+      "Data Analytics",
+      "Business Analytics"
+    ],
+    "target_job_titles": [
+      "Data Analyst",
+      "BI Analyst"
+    ],
+    "projects": [
+      {
+        "title": "Clinic Wait-Time Dashboard",
+        "url": "https://github.com/priyanatarajan-example/clinic-wait-time-dashboard",
+        "description": "Power BI report that cut average patient wait by 12 minutes.",
+        "type": "Dashboard / BI"
+      },
+      {
+        "title": "Readmission Drivers",
+        "url": "https://github.com/priyanatarajan-example/readmission-drivers",
+        "description": "Exploratory analysis of 30-day readmissions.",
+        "type": "Data analysis"
+      }
+    ],
+    "education": "B.S. Public Health, University of Illinois",
+    "education_level": "Bachelor's",
+    "experience_level": "Junior (1–3 yrs)",
+    "work_types": [
+      "Hybrid"
+    ],
+    "relocation_open": false,
+    "remote_open": false,
+    "availability": [
+      "Full-time"
+    ],
+    "work_authorization": "Authorized to work in the US (no sponsorship needed)",
+    "profile_status": "approved",
+    "featured_candidate": false,
+    "admin_notes": null,
+    "created_at": "2026-11-03T15:00:00Z",
+    "updated_at": "2026-11-23T15:00:00Z"
+  },
+  {
+    "id": "52a9a2e7-3402-5d6e-9a30-cbf739127ce9",
+    "owner_id": null,
+    "slug": "marcus-bell-52a9a2",
+    "full_name": "Marcus Bell",
+    "headline": "Cybersecurity Analyst · SOC & Cloud Security",
+    "bio": "Security+ and AWS certified analyst. I enjoy detection engineering and helping small nonprofits harden their IT.",
+    "location": "Gary, IN",
+    "email": "marcusbell@example.com",
+    "linkedin_url": "https://www.linkedin.com/in/marcusbell-example",
+    "github_url": "https://github.com/marcusbell-example",
+    "portfolio_url": null,
+    "resume_url": "https://marcusbell.example.com/resume.pdf",
+    "headshot_url": null,
+    "skills": [
+      "Network security",
+      "Cloud architecture",
+      "Incident response"
+    ],
+    "programming_languages": [
+      "Python",
+      "Bash"
+    ],
+    "tech_stack": [
+      "AWS",
+      "Splunk",
+      "Linux",
+      "Docker"
+    ],
+    "target_roles": [
+      "Cybersecurity",
+      "Cloud Engineering"
+    ],
+    "target_job_titles": [
+      "SOC Analyst",
+      "Security Engineer"
+    ],
+    "projects": [
+      {
+        "title": "Home SOC Lab",
+        "url": "https://github.com/marcusbell-example/home-soc-lab",
+        "description": "Splunk + Sysmon lab with custom detection rules for common ATT&CK techniques.",
+        "type": "Security"
+      },
+      {
+        "title": "Nonprofit Security Checklist",
+        "url": "https://github.com/marcusbell-example/nonprofit-security-checklist",
+        "description": "Free audit guide used by 20+ local nonprofits.",
+        "type": "Community / Nonprofit"
+      }
+    ],
+    "education": "Cybersecurity Certificate, Year Up",
+    "education_level": "Bootcamp / Certificate",
+    "experience_level": "Entry level (0–1 yrs)",
+    "work_types": [
+      "Remote",
+      "Hybrid",
+      "In-person"
+    ],
+    "relocation_open": true,
+    "remote_open": true,
+    "availability": [
+      "Full-time",
+      "Contract"
+    ],
+    "work_authorization": "US Citizen",
+    "profile_status": "approved",
+    "featured_candidate": false,
+    "admin_notes": null,
+    "created_at": "2026-11-04T15:00:00Z",
+    "updated_at": "2026-11-24T15:00:00Z"
+  },
+  {
+    "id": "f3fb411c-fa36-5d19-9a80-b9e03c0a6ca0",
+    "owner_id": null,
+    "slug": "lena-hoffmann-f3fb41",
+    "full_name": "Lena Hoffmann",
+    "headline": "Product Manager · Civic & EdTech products",
+    "bio": "PM who started as a teacher. I run discovery with real users and write specs engineers like reading.",
+    "location": "Evanston, IL",
+    "email": "lenahoffmann@example.com",
+    "linkedin_url": "https://www.linkedin.com/in/lenahoffmann-example",
+    "github_url": null,
+    "portfolio_url": "https://lenahoffmann.example.com",
+    "resume_url": "https://lenahoffmann.example.com/resume.pdf",
+    "headshot_url": null,
+    "skills": [
+      "Product strategy",
+      "User research",
+      "Agile",
+      "Stakeholder communication"
+    ],
+    "programming_languages": [
+      "SQL"
+    ],
+    "tech_stack": [
+      "Figma",
+      "Jira",
+      "Amplitude"
+    ],
+    "target_roles": [
+      "Product Management",
+      "UX/UI"
+    ],
+    "target_job_titles": [
+      "Associate Product Manager",
+      "Product Manager"
+    ],
+    "projects": [
+      {
+        "title": "Homework Helpline Redesign",
+        "url": "https://github.com/lenahoffmann-example/homework-helpline-redesign",
+        "description": "Led discovery and redesign that doubled weekly active students.",
+        "type": "Design / UX"
+      }
+    ],
+    "education": "M.Ed., Northwestern University",
+    "education_level": "Master's",
+    "experience_level": "Mid-level (3–5 yrs)",
+    "work_types": [
+      "Remote",
+      "Hybrid"
+    ],
+    "relocation_open": false,
+    "remote_open": true,
+    "availability": [
+      "Full-time",
+      "Part-time"
+    ],
+    "work_authorization": null,
+    "profile_status": "approved",
+    "featured_candidate": false,
+    "admin_notes": null,
+    "created_at": "2026-11-05T15:00:00Z",
+    "updated_at": "2026-11-25T15:00:00Z"
+  },
+  {
+    "id": "def17011-497e-5582-a29c-5ad8649c182c",
+    "owner_id": null,
+    "slug": "jamal-washington-def170",
+    "full_name": "Jamal Washington",
+    "headline": "ML Engineer · NLP & LLM applications",
+    "bio": "I build retrieval and classification systems with LLMs, with a focus on evaluation and cost control.",
+    "location": "Chicago, IL",
+    "email": "jamalwashington@example.com",
+    "linkedin_url": "https://www.linkedin.com/in/jamalwashington-example",
+    "github_url": "https://github.com/jamalwashington-example",
+    "portfolio_url": "https://jamalwashington.example.com",
+    "resume_url": "https://jamalwashington.example.com/resume.pdf",
+    "headshot_url": null,
+    "skills": [
+      "Machine learning",
+      "Prompt engineering",
+      "REST APIs"
+    ],
+    "programming_languages": [
+      "Python",
+      "TypeScript",
+      "SQL"
+    ],
+    "tech_stack": [
+      "PyTorch",
+      "FastAPI",
+      "Docker",
+      "PostgreSQL",
+      "GCP"
+    ],
+    "target_roles": [
+      "AI/ML",
+      "Software Engineering"
+    ],
+    "target_job_titles": [
+      "Machine Learning Engineer",
+      "AI Engineer"
+    ],
+    "projects": [
+      {
+        "title": "Grant Finder",
+        "url": "https://github.com/jamalwashington-example/grant-finder",
+        "description": "RAG search over 8,000 foundation grants with citation-backed answers.",
+        "type": "Machine learning"
+      },
+      {
+        "title": "Support Ticket Router",
+        "url": "https://github.com/jamalwashington-example/support-ticket-router",
+        "description": "Fine-tuned classifier routing tickets with 91% accuracy.",
+        "type": "Machine learning"
+      }
+    ],
+    "education": "B.S. Computer Engineering, Purdue",
+    "education_level": "Bachelor's",
+    "experience_level": "Junior (1–3 yrs)",
+    "work_types": [
+      "Remote"
+    ],
+    "relocation_open": true,
+    "remote_open": true,
+    "availability": [
+      "Full-time",
+      "Contract"
+    ],
+    "work_authorization": "US Citizen",
+    "profile_status": "approved",
+    "featured_candidate": true,
+    "admin_notes": null,
+    "created_at": "2026-11-06T15:00:00Z",
+    "updated_at": "2026-11-26T15:00:00Z"
+  },
+  {
+    "id": "32bcb17c-ed1d-5eb5-b412-fd89ecab2dd3",
+    "owner_id": null,
+    "slug": "sofia-castillo-32bcb1",
+    "full_name": "Sofia Castillo",
+    "headline": "UX/UI Designer · Accessible design systems",
+    "bio": "Designer focused on accessibility and bilingual (English/Spanish) experiences for public services.",
+    "location": "Chicago, IL",
+    "email": "sofiacastillo@example.com",
+    "linkedin_url": "https://www.linkedin.com/in/sofiacastillo-example",
+    "github_url": null,
+    "portfolio_url": "https://sofiacastillo.example.com",
+    "resume_url": "https://sofiacastillo.example.com/resume.pdf",
+    "headshot_url": null,
+    "skills": [
+      "User research",
+      "Accessibility",
+      "Prototyping"
+    ],
+    "programming_languages": [
+      "JavaScript"
+    ],
+    "tech_stack": [
+      "Figma",
+      "React",
+      "Webflow"
+    ],
+    "target_roles": [
+      "UX/UI",
+      "Product Management"
+    ],
+    "target_job_titles": [
+      "UX Designer",
+      "Product Designer"
+    ],
+    "projects": [
+      {
+        "title": "Benefits Navigator",
+        "url": "https://github.com/sofiacastillo-example/benefits-navigator",
+        "description": "Bilingual prototype helping families find public benefits.",
+        "type": "Design / UX"
+      },
+      {
+        "title": "Library Design System",
+        "url": "https://github.com/sofiacastillo-example/library-design-system",
+        "description": "WCAG AA component library for a public library website.",
+        "type": "Design / UX"
+      }
+    ],
+    "education": "B.F.A. Interaction Design, Columbia College Chicago",
+    "education_level": "Bachelor's",
+    "experience_level": "Junior (1–3 yrs)",
+    "work_types": [
+      "Hybrid",
+      "In-person"
+    ],
+    "relocation_open": false,
+    "remote_open": false,
+    "availability": [
+      "Full-time",
+      "Contract",
+      "Volunteer"
+    ],
+    "work_authorization": null,
+    "profile_status": "approved",
+    "featured_candidate": false,
+    "admin_notes": null,
+    "created_at": "2026-11-07T15:00:00Z",
+    "updated_at": "2026-11-27T15:00:00Z"
+  },
+  {
+    "id": "369ee972-11e6-5c21-9ffa-ba81090570af",
+    "owner_id": null,
+    "slug": "kevin-tran-369ee9",
+    "full_name": "Kevin Tran",
+    "headline": "Cloud Engineer · Infrastructure as Code",
+    "bio": "I automate infrastructure with Terraform and keep cloud bills sane.",
+    "location": "Schaumburg, IL",
+    "email": "kevintran@example.com",
+    "linkedin_url": "https://www.linkedin.com/in/kevintran-example",
+    "github_url": "https://github.com/kevintran-example",
+    "portfolio_url": "https://kevintran.example.com",
+    "resume_url": "https://kevintran.example.com/resume.pdf",
+    "headshot_url": null,
+    "skills": [
+      "Cloud architecture",
+      "CI/CD",
+      "Cost optimization"
+    ],
+    "programming_languages": [
+      "Python",
+      "Go",
+      "Bash"
+    ],
+    "tech_stack": [
+      "AWS",
+      "Terraform",
+      "Kubernetes",
+      "Docker",
+      "GitHub Actions"
+    ],
+    "target_roles": [
+      "Cloud Engineering",
+      "Software Engineering"
+    ],
+    "target_job_titles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "projects": [
+      {
+        "title": "Serverless Image Pipeline",
+        "url": "https://github.com/kevintran-example/serverless-image-pipeline",
+        "description": "Lambda + S3 pipeline processing 50k images/day for under $20/month.",
+        "type": "Cloud / DevOps"
+      }
+    ],
+    "education": "B.S. Information Technology, Northern Illinois University",
+    "education_level": "Bachelor's",
+    "experience_level": "Mid-level (3–5 yrs)",
+    "work_types": [
+      "Remote",
+      "Hybrid"
+    ],
+    "relocation_open": true,
+    "remote_open": true,
+    "availability": [
+      "Full-time"
+    ],
+    "work_authorization": "Will require sponsorship",
+    "profile_status": "approved",
+    "featured_candidate": false,
+    "admin_notes": null,
+    "created_at": "2026-11-08T15:00:00Z",
+    "updated_at": "2026-11-28T15:00:00Z"
+  },
+  {
+    "id": "3f9a0698-57b3-540f-bfb7-7b1de2a93518",
+    "owner_id": null,
+    "slug": "aaliyah-johnson-3f9a06",
+    "full_name": "Aaliyah Johnson",
+    "headline": "Marketing Analyst · Attribution & experimentation",
+    "bio": "I measure what's working in marketing and design experiments to prove it.",
+    "location": "Oak Park, IL",
+    "email": "aaliyahjohnson@example.com",
+    "linkedin_url": "https://www.linkedin.com/in/aaliyahjohnson-example",
+    "github_url": "https://github.com/aaliyahjohnson-example",
+    "portfolio_url": null,
+    "resume_url": "https://aaliyahjohnson.example.com/resume.pdf",
+    "headshot_url": null,
+    "skills": [
+      "A/B testing",
+      "Data visualization",
+      "Statistics"
+    ],
+    "programming_languages": [
+      "SQL",
+      "Python",
+      "R"
+    ],
+    "tech_stack": [
+      "Google Analytics",
+      "Tableau",
+      "Excel",
+      "BigQuery"
+    ],
+    "target_roles": [
+      "Marketing Analytics",
+      "Data Analytics"
+    ],
+    "target_job_titles": [
+      "Marketing Analyst",
+      "Growth Analyst"
+    ],
+    "projects": [
+      {
+        "title": "Donation Campaign Uplift",
+        "url": "https://github.com/aaliyahjohnson-example/donation-campaign-uplift",
+        "description": "Geo-holdout test measuring a 14% lift from email campaigns.",
+        "type": "Data analysis"
+      }
+    ],
+    "education": "B.A. Economics, Loyola University Chicago",
+    "education_level": "Bachelor's",
+    "experience_level": "Entry level (0–1 yrs)",
+    "work_types": [
+      "Remote",
+      "Hybrid",
+      "In-person"
+    ],
+    "relocation_open": true,
+    "remote_open": true,
+    "availability": [
+      "Full-time",
+      "Internship"
+    ],
+    "work_authorization": "US Citizen",
+    "profile_status": "approved",
+    "featured_candidate": false,
+    "admin_notes": null,
+    "created_at": "2026-11-09T15:00:00Z",
+    "updated_at": "2026-11-29T15:00:00Z"
+  },
+  {
+    "id": "65cfff97-5672-53f9-8d61-dacb460039e2",
+    "owner_id": null,
+    "slug": "omar-haddad-65cfff",
+    "full_name": "Omar Haddad",
+    "headline": "Data Engineer · Pipelines & warehouses",
+    "bio": "Data engineer who enjoys modeling clean, tested warehouse layers with dbt.",
+    "location": "Chicago, IL",
+    "email": "omarhaddad@example.com",
+    "linkedin_url": "https://www.linkedin.com/in/omarhaddad-example",
+    "github_url": "https://github.com/omarhaddad-example",
+    "portfolio_url": "https://omarhaddad.example.com",
+    "resume_url": "https://omarhaddad.example.com/resume.pdf",
+    "headshot_url": null,
+    "skills": [
+      "ETL",
+      "Data cleaning",
+      "Data modeling"
+    ],
+    "programming_languages": [
+      "Python",
+      "SQL",
+      "Java"
+    ],
+    "tech_stack": [
+      "Spark",
+      "dbt",
+      "Snowflake",
+      "Airflow",
+      "AWS"
+    ],
+    "target_roles": [
+      "Data Analytics",
+      "Data Science",
+      "Cloud Engineering"
+    ],
+    "target_job_titles": [
+      "Data Engineer",
+      "Analytics Engineer"
+    ],
+    "projects": [
+      {
+        "title": "Open Payments Warehouse",
+        "url": "https://github.com/omarhaddad-example/open-payments-warehouse",
+        "description": "dbt project modeling 10 years of CMS Open Payments data.",
+        "type": "Data analysis"
+      },
+      {
+        "title": "Air Quality Streaming",
+        "url": "https://github.com/omarhaddad-example/air-quality-streaming",
+        "description": "Kafka + Spark pipeline for PurpleAir sensors across Chicago.",
+        "type": "Cloud / DevOps"
+      }
+    ],
+    "education": "M.S. Computer Science, Illinois Tech",
+    "education_level": "Master's",
+    "experience_level": "Junior (1–3 yrs)",
+    "work_types": [
+      "Hybrid",
+      "In-person"
+    ],
+    "relocation_open": false,
+    "remote_open": false,
+    "availability": [
+      "Full-time"
+    ],
+    "work_authorization": "Authorized to work in the US (no sponsorship needed)",
+    "profile_status": "approved",
+    "featured_candidate": false,
+    "admin_notes": null,
+    "created_at": "2026-11-01T15:00:00Z",
+    "updated_at": "2026-11-21T15:00:00Z"
+  },
+  {
+    "id": "ccd70ba5-2ece-5763-87c3-aa545ba8bf52",
+    "owner_id": null,
+    "slug": "grace-kim-ccd70b",
+    "full_name": "Grace Kim",
+    "headline": "Student · Aspiring Software Engineer",
+    "bio": "CS junior looking for a summer internship. Teaching assistant for intro programming.",
+    "location": "Champaign, IL",
+    "email": "gracekim@example.com",
+    "linkedin_url": "https://www.linkedin.com/in/gracekim-example",
+    "github_url": "https://github.com/gracekim-example",
+    "portfolio_url": null,
+    "resume_url": "https://gracekim.example.com/resume.pdf",
+    "headshot_url": null,
+    "skills": [
+      "REST APIs",
+      "Agile"
+    ],
+    "programming_languages": [
+      "Java",
+      "Python",
+      "C++"
+    ],
+    "tech_stack": [
+      "React",
+      "Flask",
+      "Git"
+    ],
+    "target_roles": [
+      "Software Engineering",
+      "AI/ML"
+    ],
+    "target_job_titles": [
+      "Software Engineering Intern"
+    ],
+    "projects": [
+      {
+        "title": "Course Planner",
+        "url": "https://github.com/gracekim-example/course-planner",
+        "description": "Web app that builds conflict-free class schedules.",
+        "type": "Web app"
+      }
+    ],
+    "education": "B.S. Computer Science (in progress), UIUC",
+    "education_level": "Bachelor's",
+    "experience_level": "Student",
+    "work_types": [
+      "Remote",
+      "Hybrid",
+      "In-person"
+    ],
+    "relocation_open": true,
+    "remote_open": true,
+    "availability": [
+      "Internship",
+      "Volunteer"
+    ],
+    "work_authorization": null,
+    "profile_status": "approved",
+    "featured_candidate": false,
+    "admin_notes": null,
+    "created_at": "2026-11-02T15:00:00Z",
+    "updated_at": "2026-11-22T15:00:00Z"
+  },
+  {
+    "id": "43820393-2876-58cb-837b-3961a0131962",
+    "owner_id": null,
+    "slug": "tom-s-medina-438203",
+    "full_name": "Tomás Medina",
+    "headline": "Nonprofit Operations & Data Coordinator",
+    "bio": "I keep nonprofit programs running smoothly: CRM cleanup, grant reporting and volunteer ops.",
+    "location": "Cicero, IL",
+    "email": "tomsmedina@example.com",
+    "linkedin_url": "https://www.linkedin.com/in/tomsmedina-example",
+    "github_url": null,
+    "portfolio_url": "https://tomsmedina.example.com",
+    "resume_url": "https://tomsmedina.example.com/resume.pdf",
+    "headshot_url": null,
+    "skills": [
+      "Project management",
+      "Data cleaning",
+      "Stakeholder communication"
+    ],
+    "programming_languages": [
+      "SQL"
+    ],
+    "tech_stack": [
+      "Salesforce",
+      "Excel",
+      "Airtable",
+      "Power BI"
+    ],
+    "target_roles": [
+      "Nonprofit Operations",
+      "Business Analytics"
+    ],
+    "target_job_titles": [
+      "Operations Coordinator",
+      "Program Data Manager"
+    ],
+    "projects": [
+      {
+        "title": "Grant Reporting Automation",
+        "url": "https://github.com/tomsmedina-example/grant-reporting-automation",
+        "description": "Airtable automations that cut quarterly reporting from 3 days to 4 hours.",
+        "type": "Community / Nonprofit"
+      }
+    ],
+    "education": "B.A. Sociology, Northeastern Illinois University",
+    "education_level": "Bachelor's",
+    "experience_level": "Mid-level (3–5 yrs)",
+    "work_types": [
+      "Hybrid",
+      "In-person"
+    ],
+    "relocation_open": false,
+    "remote_open": false,
+    "availability": [
+      "Full-time",
+      "Part-time",
+      "Volunteer"
+    ],
+    "work_authorization": null,
+    "profile_status": "approved",
+    "featured_candidate": false,
+    "admin_notes": null,
+    "created_at": "2026-11-03T15:00:00Z",
+    "updated_at": "2026-11-23T15:00:00Z"
+  }
+]
