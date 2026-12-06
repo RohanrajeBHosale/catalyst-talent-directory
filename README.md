@@ -105,4 +105,4 @@ One `profiles` row per member. It covers every field in the project brief, plus 
 
 ## License
 
-All rights reserved. Free for ChiEAC's non-commercial use; commercial use requires a separate paid agreement. See [LICENSE](LICENSE).
+All rights reserved. Provided for review and evaluation only; any other use, by any organization, requires a separate paid agreement. See [LICENSE](LICENSE).

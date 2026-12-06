@@ -1,19 +1,19 @@
 Catalyst Talent Directory
 Copyright (c) 2026 RohanrajeBHosale. All rights reserved.
 
-Permission is granted to ChiEAC and its Data Science Alliance to view, run, evaluate and use this software and its
-documentation for non-commercial purposes, including operating the Catalyst
-Talent Directory for its members at no charge.
+This software and its documentation are made available for review and
+evaluation only. Permission is granted to view the source code, run it locally
+and use the demonstration site solely to evaluate the work.
 
-Commercial use is not permitted without a separate written agreement with the
-copyright holder that includes payment terms. Commercial use includes, but is
-not limited to: selling, licensing or sublicensing the software; offering it,
-or a service built on it, to paying customers; charging employers, recruiters
-or members for access; and incorporating it into a commercial product.
+No other use is permitted by any person or organization, including ChiEAC and
+its Data Science Alliance, without a separate written agreement with the
+copyright holder that includes payment terms. This includes, but is not limited
+to: operating the software or any part of it for members, employers or
+recruiters; deploying, hosting or running it outside an evaluation; copying,
+modifying, redistributing or building on it; selling, licensing or sublicensing
+it; and incorporating it into another product or service.
 
-No other rights are granted. Redistribution or modification for any purpose
-other than those permitted above requires the copyright holder's written
-permission.
+No other rights are granted, whether by implication, estoppel or otherwise.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
