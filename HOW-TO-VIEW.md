@@ -69,7 +69,3 @@ Access rules are enforced by the database itself: the public only ever sees appr
 ## Usage terms
 
 This project is submitted for review and evaluation only. Viewing the live site, reading the code and running it locally to evaluate the work are welcome. Any other use, including operating it for members, hosting it, or copying or building on the code, requires a separate written agreement. The full terms are in the `LICENSE` file.
-
-## Interested in using it?
-
-The Catalyst Talent Directory is available to purchase or license for ChiEAC's ongoing use. That can include handing over the code and hosting, setting it up on ChiEAC's own accounts, replacing the sample profiles with real members, and support after launch. Pricing and terms are open for discussion; reply to the email this came with to start that conversation.
