@@ -102,3 +102,7 @@ One `profiles` row per member. It covers every field in the project brief, plus 
 | `v0.2.0-phase2` | Talent directory, search and filters |
 | `v0.3.0-phase3` | Profile pages, member submissions, admin review |
 | `v1.0.0` | Documentation and launch-ready release |
+
+## License
+
+All rights reserved. Free for ChiEAC's non-commercial use; commercial use requires a separate paid agreement. See [LICENSE](LICENSE).
