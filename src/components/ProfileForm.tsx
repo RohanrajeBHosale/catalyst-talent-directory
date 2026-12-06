@@ -60,7 +60,7 @@ function CheckGroup({ legend, options, value, onChange, error }: { legend: strin
         {options.map((o) => {
           const on = value.includes(o);
           return (
-            <label key={o} className={`cursor-pointer rounded-full border px-3 py-1 text-sm ${on ? "border-indigo-600 bg-indigo-600 text-white" : "border-slate-300 bg-white text-slate-700 hover:border-indigo-400"}`}>
+            <label key={o} className={`cursor-pointer rounded-full border px-3 py-1 text-sm ${on ? "border-brand-700 bg-brand-700 text-white" : "border-slate-300 bg-white text-slate-700 hover:border-brand-400"}`}>
               <input type="checkbox" className="sr-only" checked={on} onChange={() => onChange(on ? value.filter((v) => v !== o) : [...value, o])} />
               {o}
             </label>
@@ -244,7 +244,7 @@ export function ProfileForm({
             <input id="resume" type="file" accept="application/pdf" onChange={(e) => setResume(e.target.files?.[0] ?? null)} className="text-sm file:mr-3 file:rounded-lg file:border-0 file:bg-slate-100 file:px-3 file:py-1.5 file:text-sm file:font-medium hover:file:bg-slate-200" />
             {form.resume_url && !resume && (
               <>
-                <a href={form.resume_url} target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-indigo-600 hover:underline">Current résumé ↗</a>
+                <a href={form.resume_url} target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-brand-700 hover:underline">Current résumé ↗</a>
                 <button type="button" className="text-sm text-slate-500 hover:text-rose-700" onClick={() => set("resume_url", null)}>Remove</button>
               </>
             )}
@@ -258,7 +258,7 @@ export function ProfileForm({
         <CheckGroup legend="Open to *" options={AVAILABILITY} value={form.availability} onChange={(v) => set("availability", v)} error={errors.availability} />
         <CheckGroup legend="Preferred work type *" options={WORK_TYPES} value={form.work_types} onChange={(v) => set("work_types", v)} error={errors.work_types} />
         <label className="flex items-center gap-2 text-sm text-slate-700">
-          <input type="checkbox" className="h-4 w-4 accent-indigo-600" checked={form.relocation_open} onChange={(e) => set("relocation_open", e.target.checked)} />
+          <input type="checkbox" className="h-4 w-4 accent-brand-700" checked={form.relocation_open} onChange={(e) => set("relocation_open", e.target.checked)} />
           I&apos;m open to relocating
         </label>
         <Field label="Work authorization (optional)" htmlFor="auth" hint="Only shared if you choose. Leave blank to keep it private.">

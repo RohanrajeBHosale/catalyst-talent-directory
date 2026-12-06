@@ -153,8 +153,8 @@ export function AdminTable({ profiles }: { profiles: Profile[] }) {
                   <td className="px-4 py-3 text-xs text-slate-600">{p.target_roles.join(", ") || "—"}</td>
                   <td className="px-4 py-3 text-xs">
                     <div className="flex flex-col gap-0.5">
-                      {p.resume_url ? <a href={p.resume_url} target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">Résumé</a> : <span className="text-slate-400">No résumé</span>}
-                      {p.github_url ? <a href={p.github_url} target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">GitHub</a> : <span className="text-slate-400">No GitHub</span>}
+                      {p.resume_url ? <a href={p.resume_url} target="_blank" rel="noopener noreferrer" className="text-brand-700 hover:underline">Résumé</a> : <span className="text-slate-400">No résumé</span>}
+                      {p.github_url ? <a href={p.github_url} target="_blank" rel="noopener noreferrer" className="text-brand-700 hover:underline">GitHub</a> : <span className="text-slate-400">No GitHub</span>}
                     </div>
                   </td>
                   <td className="whitespace-nowrap px-4 py-3 text-xs text-slate-500">{fmt(p.updated_at)}</td>
@@ -179,7 +179,7 @@ export function AdminTable({ profiles }: { profiles: Profile[] }) {
                         {p.featured_candidate ? "Unfeature" : "Feature"}
                       </button>
                       <Link href={`/admin/profiles/${p.id}`} className={`${action} bg-slate-100 text-slate-700 hover:bg-slate-200`}>Edit</Link>
-                      <Link href={`/talent/${p.slug}`} className={`${action} text-indigo-600 hover:bg-indigo-50`}>View</Link>
+                      <Link href={`/talent/${p.slug}`} className={`${action} text-brand-700 hover:bg-brand-50`}>View</Link>
                       <button disabled={busy} onClick={() => remove(p)} className={`${action} text-rose-700 hover:bg-rose-50`}>Delete</button>
                     </div>
                   </td>

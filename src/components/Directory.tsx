@@ -114,7 +114,7 @@ export function Directory({ profiles, initialFilters }: { profiles: Profile[]; i
             <label key={k} className="flex cursor-pointer items-center gap-2 text-sm text-slate-700">
               <input
                 type="checkbox"
-                className="h-4 w-4 rounded border-slate-300 accent-indigo-600"
+                className="h-4 w-4 rounded border-slate-300 accent-brand-700"
                 checked={filters[k]}
                 onChange={(e) => setFilters((f) => ({ ...f, [k]: e.target.checked }))}
               />
@@ -183,7 +183,7 @@ export function Directory({ profiles, initialFilters }: { profiles: Profile[]; i
                 key={c.label}
                 type="button"
                 onClick={c.clear}
-                className="inline-flex items-center gap-1 rounded-full bg-indigo-600 px-2.5 py-1 text-xs font-medium text-white hover:bg-indigo-700"
+                className="inline-flex items-center gap-1 rounded-full bg-brand-700 px-2.5 py-1 text-xs font-medium text-white hover:bg-brand-800"
                 aria-label={`Remove filter ${c.label}`}
               >
                 {c.label} <span aria-hidden="true">×</span>
@@ -209,7 +209,7 @@ export function Directory({ profiles, initialFilters }: { profiles: Profile[]; i
             <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center">
               <p className="font-medium text-slate-900">No candidates match these filters.</p>
               <p className="mt-1 text-sm text-slate-600">Try removing a filter or searching a broader term.</p>
-              <button type="button" onClick={() => setFilters(EMPTY_FILTERS)} className="mt-4 text-sm font-semibold text-indigo-600 hover:underline">
+              <button type="button" onClick={() => setFilters(EMPTY_FILTERS)} className="mt-4 text-sm font-semibold text-brand-700 hover:underline">
                 Clear all filters
               </button>
             </div>
@@ -250,7 +250,7 @@ function FacetGroup({
           <label key={o.value} className="flex cursor-pointer items-center gap-2 text-sm text-slate-700">
             <input
               type="checkbox"
-              className="h-4 w-4 rounded border-slate-300 accent-indigo-600"
+              className="h-4 w-4 rounded border-slate-300 accent-brand-700"
               checked={selected.includes(o.value)}
               onChange={() => onToggle(o.value)}
             />
@@ -260,7 +260,7 @@ function FacetGroup({
         ))}
       </div>
       {options.length > limit && (
-        <button type="button" onClick={() => setExpanded((e) => !e)} className="mt-2 text-xs font-semibold text-indigo-600 hover:underline">
+        <button type="button" onClick={() => setExpanded((e) => !e)} className="mt-2 text-xs font-semibold text-brand-700 hover:underline">
           {expanded ? "Show fewer" : `Show all ${options.length}`}
         </button>
       )}

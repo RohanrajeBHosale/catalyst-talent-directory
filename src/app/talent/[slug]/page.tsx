@@ -47,7 +47,7 @@ export default async function TalentProfilePage({ params }: Props) {
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-      <Link href="/" className="text-sm font-medium text-indigo-600 hover:underline">← Back to directory</Link>
+      <Link href="/" className="text-sm font-medium text-brand-700 hover:underline">← Back to directory</Link>
 
       {p.profile_status !== "approved" && (
         <p className="mt-4 rounded-lg border border-amber-200 bg-amber-50 px-4 py-2 text-sm text-amber-900">
@@ -70,7 +70,7 @@ export default async function TalentProfilePage({ params }: Props) {
             <div className="mt-4 flex flex-wrap gap-2">
               <a
                 href={`mailto:${p.email}?subject=${encodeURIComponent("Opportunity via Catalyst Talent Directory")}`}
-                className="inline-flex items-center gap-2 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700"
+                className="inline-flex items-center gap-2 rounded-sm bg-brand-700 px-4 py-2 text-sm font-semibold text-white hover:bg-brand-800"
               >
                 <LinkIcon kind="email" /> Contact {p.full_name.split(" ")[0]}
               </a>
@@ -106,7 +106,7 @@ export default async function TalentProfilePage({ params }: Props) {
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <h3 className="font-semibold text-slate-900">
                         {pr.url ? (
-                          <a href={pr.url} target="_blank" rel="noopener noreferrer" className="hover:text-indigo-600 hover:underline">
+                          <a href={pr.url} target="_blank" rel="noopener noreferrer" className="hover:text-brand-700 hover:underline">
                             {pr.title} ↗
                           </a>
                         ) : (
@@ -156,7 +156,7 @@ export default async function TalentProfilePage({ params }: Props) {
           </Section>
 
           <Section title="Contact">
-            <a href={`mailto:${p.email}`} className="break-all text-sm font-medium text-indigo-600 hover:underline">{p.email}</a>
+            <a href={`mailto:${p.email}`} className="break-all text-sm font-medium text-brand-700 hover:underline">{p.email}</a>
           </Section>
         </div>
       </div>

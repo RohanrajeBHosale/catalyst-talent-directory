@@ -33,9 +33,9 @@ export function TagInput({
       {hint && <p className="mb-1.5 text-xs text-slate-500">{hint}</p>}
       <div className={`${inputClass} flex flex-wrap items-center gap-1.5 py-1.5 ${error ? "border-rose-400" : ""}`}>
         {value.map((v) => (
-          <span key={v} className="inline-flex items-center gap-1 rounded-full bg-indigo-50 px-2 py-0.5 text-xs font-medium text-indigo-800">
+          <span key={v} className="inline-flex items-center gap-1 rounded-full bg-brand-50 px-2 py-0.5 text-xs font-medium text-brand-900">
             {v}
-            <button type="button" onClick={() => onChange(value.filter((x) => x !== v))} aria-label={`Remove ${v}`} className="text-indigo-500 hover:text-indigo-900">
+            <button type="button" onClick={() => onChange(value.filter((x) => x !== v))} aria-label={`Remove ${v}`} className="text-brand-500 hover:text-brand-950">
               ×
             </button>
           </span>
@@ -75,7 +75,7 @@ export function TagInput({
               key={s}
               type="button"
               onClick={() => add(s)}
-              className="rounded-full border border-dashed border-slate-300 px-2 py-0.5 text-xs text-slate-600 hover:border-indigo-400 hover:text-indigo-700"
+              className="rounded-full border border-dashed border-slate-300 px-2 py-0.5 text-xs text-slate-600 hover:border-brand-400 hover:text-brand-800"
             >
               + {s}
             </button>

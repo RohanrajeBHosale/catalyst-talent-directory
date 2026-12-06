@@ -17,7 +17,7 @@ export default async function AdminEditProfile({ params }: { params: Promise<{ i
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-8 sm:px-6">
-      <Link href="/admin" className="text-sm font-medium text-indigo-600 hover:underline">← Back to dashboard</Link>
+      <Link href="/admin" className="text-sm font-medium text-brand-700 hover:underline">← Back to dashboard</Link>
       <h1 className="mt-3 text-2xl font-bold text-slate-900">Edit {profile.full_name}</h1>
       <p className="mt-1 text-sm text-slate-600">
         Admin edits keep the profile&apos;s current status ({profile.profile_status}). Uploads go into the member&apos;s file folder.

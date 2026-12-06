@@ -1,11 +1,25 @@
 @import "tailwindcss";
 
 @theme inline {
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-poppins);
+}
+
+/* ChiEAC brand greens, built around #0E604C (700) and #073026 (900). */
+@theme {
+  --color-brand-50: #ecf7f3;
+  --color-brand-100: #d2ece3;
+  --color-brand-200: #a6d8c7;
+  --color-brand-300: #73bfa5;
+  --color-brand-400: #3f9f81;
+  --color-brand-500: #1f8466;
+  --color-brand-600: #137156;
+  --color-brand-700: #0e604c;
+  --color-brand-800: #0a4a3b;
+  --color-brand-900: #073026;
+  --color-brand-950: #041d17;
 }
 
 body {
-  background: #f8fafc;
+  background: #f7faf9;
   color: #0f172a;
 }

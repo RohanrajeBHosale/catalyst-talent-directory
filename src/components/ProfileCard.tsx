@@ -12,7 +12,7 @@ export function ProfileCard({ profile: p }: { profile: Profile }) {
   ].filter(Boolean) as { kind: "linkedin" | "github" | "portfolio"; href: string; label: string }[];
 
   return (
-    <article className="relative flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-indigo-200 hover:shadow-md">
+    <article className="relative flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-brand-200 hover:shadow-md">
       {p.featured_candidate && (
         <span className="absolute right-4 top-4">
           <Tag tone="amber">★ Featured</Tag>
