@@ -12,7 +12,9 @@ export function LoginForm({ next }: { next: string }) {
   async function onSubmit(e: React.FormEvent) {
     e.preventDefault();
     setState("sending");
-    const site = process.env.NEXT_PUBLIC_SITE_URL || window.location.origin;
+    // Send members back to the address they signed in from (custom domain or vercel.app).
+    // Supabase only honours addresses listed under Authentication → URL Configuration.
+    const site = window.location.origin;
     const { error } = await createClient().auth.signInWithOtp({
       email: email.trim(),
       options: { emailRedirectTo: `${site}/auth/callback?next=${encodeURIComponent(next)}` },
